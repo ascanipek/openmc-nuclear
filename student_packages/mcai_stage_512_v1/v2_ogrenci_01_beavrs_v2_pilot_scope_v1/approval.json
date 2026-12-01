@@ -1,0 +1,7 @@
+{
+  "status": "approved",
+  "authorization": "user stage-512 technical package request 2026-12-01",
+  "meaning": "Transport preparation only; no physical or ML acceptance",
+  "package_sha256": "9fd520ca6d3e24750a66510eff62ab32637838f2ac6a6b10ad90311095f96d80",
+  "hashes_sha256": "0a6071a06e9539435207e897cbb033ca58333bd54acd67c16f252281169f47de"
+}

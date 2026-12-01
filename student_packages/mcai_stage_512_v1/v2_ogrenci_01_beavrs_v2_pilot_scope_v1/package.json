@@ -1,0 +1,16 @@
+{
+  "package_id": "v2_ogrenci_01_beavrs_v2_pilot_scope_v1",
+  "model": "beavrs_derived_3d_assembly_v2_proposed",
+  "state": "production_ready",
+  "project_root": ".",
+  "package_path": "student_packages/mcai_stage_512_v1/v2_ogrenci_01_beavrs_v2_pilot_scope_v1",
+  "space_config": "configs/v2_parameter_space_pilot_scope_v1.json",
+  "profile_config": "configs/v2_calculation_profile_mcai512_80k_48h_research_v1.json",
+  "notebook_hash_schema": "notebook-inputs-v1",
+  "space_id": "beavrs_v2_pilot_scope_v1",
+  "profile_id": "mcai_stage_512_80k_48h_research_v1",
+  "reference_config_sha256": "834a783ce2ac14cebdc1579e87bd731f0899251e3113c28d46cec42b52c223a6",
+  "manifest_sha256": "fd9bd52d0e18f44821af6404ffe4d4cfd17f181f45bbaac9f1d82bbd332c03a8",
+  "hashes_sha256": "0a6071a06e9539435207e897cbb033ca58333bd54acd67c16f252281169f47de",
+  "resume_checked_sha256": "e753de61f02026894bf390998515c0746db59b0f1d48f8ef3498e1e91e10c635"
+}

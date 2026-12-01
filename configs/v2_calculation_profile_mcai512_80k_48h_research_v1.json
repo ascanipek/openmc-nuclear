@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "mcai_stage_512_80k_48h_research_v1",
+  "status": "approved",
+  "purpose": "New 512 stage; four sequential 128-case student groups",
+  "calculation": {
+    "particles_per_generation": 80000,
+    "batches": 600,
+    "inactive": 300,
+    "generations_per_batch": 1,
+    "threads": 6
+  },
+  "seed_base": 200001,
+  "group_runtime_budget_seconds": 172800,
+  "production_approval": "technical_research_transport_only",
+  "decision_source": "User stage-512 package request, 2026-12-01"
+}

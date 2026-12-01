@@ -1,0 +1,31 @@
+{
+  "old_audit": {
+    "dataset_manifest_sha256": "5ed72d1b4a14970402f4a4036603fd00c2ad1d917048bd698e4d36556daccd5e",
+    "source_count": 512,
+    "source_attempt_states": {
+      "completed": 512
+    },
+    "unique_scenario_ids": 512,
+    "unique_parameter_combinations": 512,
+    "split_counts": {
+      "train": 464,
+      "calibration": 25,
+      "test": 23
+    },
+    "split_files": {
+      "identities": "/home/ascanipek/openmc-proje/datasets/v2_512_combined_v1/scenarios.csv",
+      "targets": "/home/ascanipek/openmc-proje/datasets/v2_512_combined_v1/targets_keff.csv",
+      "membership": "/home/ascanipek/openmc-proje/datasets/v2_512_combined_v1/splits.json",
+      "fields": "/home/ascanipek/openmc-proje/datasets/v2_512_combined_v1/fields.npz"
+    },
+    "model_membership": "All 512 target rows exist; frozen combined model used only 464 train rows",
+    "physical_acceptance": "PROVISIONAL_EXPLORATORY"
+  },
+  "new_count": 512,
+  "development": 448,
+  "final_test": 64,
+  "per_student": 128,
+  "rejected_count": 0,
+  "catalogue_sha256": "4079a029edf8ee8bbb9debe70ebcc0261826057fc503c37929dcb94fdbc78f76",
+  "profile_sha256": "ca853e2e654be4b1025cfa3ba85345d60a7eac71288907c64609a30ecf6630e3"
+}

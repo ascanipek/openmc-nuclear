@@ -1,0 +1,39 @@
+{
+  "new_scenarios": 512,
+  "old_new_overlap": 0,
+  "packages": [
+    {
+      "package": "v2_ogrenci_01_beavrs_v2_pilot_scope_v1",
+      "cases": 128,
+      "preflight": "passed",
+      "status": "not_started",
+      "development": 112,
+      "final_test": 16
+    },
+    {
+      "package": "v2_ogrenci_02_beavrs_v2_pilot_scope_v1",
+      "cases": 128,
+      "preflight": "passed",
+      "status": "not_started",
+      "development": 112,
+      "final_test": 16
+    },
+    {
+      "package": "v2_ogrenci_03_beavrs_v2_pilot_scope_v1",
+      "cases": 128,
+      "preflight": "passed",
+      "status": "not_started",
+      "development": 112,
+      "final_test": 16
+    },
+    {
+      "package": "v2_ogrenci_04_beavrs_v2_pilot_scope_v1",
+      "cases": 128,
+      "preflight": "passed",
+      "status": "not_started",
+      "development": 112,
+      "final_test": 16
+    }
+  ],
+  "openmc_transport_started": false
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "owner": "ogrenci_01",
+    "zip": "/home/ascanipek/openmc-proje/research/mcai_stage_512_v1/archives/mcai_stage_512_ogrenci_01.zip",
+    "bytes": 124449,
+    "sha256": "4bf4d392a04596feff5049867b9a5cb6cd34a4a7295684806e6b1fc687c16fc2",
+    "clean_extract_verify": "passed",
+    "clean_extract_preflight": "passed"
+  },
+  {
+    "owner": "ogrenci_02",
+    "zip": "/home/ascanipek/openmc-proje/research/mcai_stage_512_v1/archives/mcai_stage_512_ogrenci_02.zip",
+    "bytes": 124424,
+    "sha256": "2040ae32f1a3bba3bcc8c012db5c388c223987221572ef8df675094ca9f5d180",
+    "clean_extract_verify": "passed",
+    "clean_extract_preflight": "passed"
+  },
+  {
+    "owner": "ogrenci_03",
+    "zip": "/home/ascanipek/openmc-proje/research/mcai_stage_512_v1/archives/mcai_stage_512_ogrenci_03.zip",
+    "bytes": 124406,
+    "sha256": "3890c9cba6c604d25794642a99d11f9967e6ec541f5c0c3cb90fd075f1e630ef",
+    "clean_extract_verify": "passed",
+    "clean_extract_preflight": "passed"
+  },
+  {
+    "owner": "ogrenci_04",
+    "zip": "/home/ascanipek/openmc-proje/research/mcai_stage_512_v1/archives/mcai_stage_512_ogrenci_04.zip",
+    "bytes": 124446,
+    "sha256": "a20c6e4b442527ed8e6ac80bbd61d2124b295b35e8bc839b799c2a6eb2a37db7",
+    "clean_extract_verify": "passed",
+    "clean_extract_preflight": "passed"
+  }
+]

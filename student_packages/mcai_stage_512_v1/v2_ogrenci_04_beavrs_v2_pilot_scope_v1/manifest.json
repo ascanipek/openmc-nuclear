@@ -1,0 +1,2830 @@
+{
+  "schema_version": 1,
+  "group_id": "v2_ogrenci_04_beavrs_v2_pilot_scope_v1",
+  "model": "beavrs_derived_3d_assembly_v2_proposed",
+  "space_id": "beavrs_v2_pilot_scope_v1",
+  "profile_id": "mcai_stage_512_80k_48h_research_v1",
+  "space_sha256": "637e3fc2fb7ec5eb9be4b152fdb247dd82757119b4551db72fa3e1f80abb3b8a",
+  "profile_sha256": "ca853e2e654be4b1025cfa3ba85345d60a7eac71288907c64609a30ecf6630e3",
+  "reference_config_sha256": "834a783ce2ac14cebdc1579e87bd731f0899251e3113c28d46cec42b52c223a6",
+  "production_gate": "production_ready",
+  "group_runtime_budget_seconds": 172800,
+  "experiments": [
+    {
+      "experiment_id": "V2-OGRENCI_04-0001",
+      "scenario_id": "dd7c7063fd0091f01f1d894922abcd8fb8ca5e056b8bff25b761128c19b2e733",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0850288201123477,
+        "fuel_temperature_K": 568.3490310460329,
+        "moderator_temperature_K": 574.1500411778688,
+        "coolant_pressure_MPa": 15.97588405199349,
+        "elemental_boron_ppm": 821.2632801616564,
+        "pin_pitch_cm": 1.269095873273909,
+        "pellet_radius_cm": 0.39261354160495104,
+        "insertion_percent": 92.66312951222062
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200004
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0002",
+      "scenario_id": "f17451cd3646b075f815e16dbe4c29b35b36457c1cce73e302dc2231b6757f63",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4723788890056313,
+        "fuel_temperature_K": 572.7627124302089,
+        "moderator_temperature_K": 557.0290407389402,
+        "coolant_pressure_MPa": 15.45977951399982,
+        "elemental_boron_ppm": 494.6253179339692,
+        "pin_pitch_cm": 1.2652924779802561,
+        "pellet_radius_cm": 0.3945450030034408,
+        "insertion_percent": 4.879554081708193
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200008
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0003",
+      "scenario_id": "3dd32bcb429c7ac12efeda683cdb4a59153d97a84b09f3889237bd750910ce6e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8785040875896812,
+        "fuel_temperature_K": 574.4658212400973,
+        "moderator_temperature_K": 564.7662710621953,
+        "coolant_pressure_MPa": 15.511807469651103,
+        "elemental_boron_ppm": 24.616899364627898,
+        "pin_pitch_cm": 1.2612391756661236,
+        "pellet_radius_cm": 0.3949244775436819,
+        "insertion_percent": 6.8970427848398685
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200012
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0004",
+      "scenario_id": "d735759828c96ac588028b75394eec97441ba967a34ad728b67ba1d25d63afd2",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6525249843485654,
+        "fuel_temperature_K": 568.8801129385829,
+        "moderator_temperature_K": 567.6640219464898,
+        "coolant_pressure_MPa": 15.060093270614743,
+        "elemental_boron_ppm": 304.8366482136771,
+        "pin_pitch_cm": 1.2643797972612083,
+        "pellet_radius_cm": 0.392837403328158,
+        "insertion_percent": 94.09544439986348
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200016
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0005",
+      "scenario_id": "bb6f87a345746b094fb80dbf915d2856f321e048155c7ea964b5cd8691ef3abd",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9333910792134703,
+        "fuel_temperature_K": 572.1441919021308,
+        "moderator_temperature_K": 569.7556665949523,
+        "coolant_pressure_MPa": 15.171175492927432,
+        "elemental_boron_ppm": 705.3466111421585,
+        "pin_pitch_cm": 1.2543504029512405,
+        "pellet_radius_cm": 0.391714005288668,
+        "insertion_percent": 19.09758932888508
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200020
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0006",
+      "scenario_id": "dedaa5138a1d788e95ee4ded6a73c92d187bf9e463825daedd20cf0df9cd4744",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4086745962500573,
+        "fuel_temperature_K": 566.4797481745481,
+        "moderator_temperature_K": 562.6734058968723,
+        "coolant_pressure_MPa": 15.655116887763143,
+        "elemental_boron_ppm": 911.420884123072,
+        "pin_pitch_cm": 1.2500379483029247,
+        "pellet_radius_cm": 0.39114545654505495,
+        "insertion_percent": 81.8994753062725
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200024
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0007",
+      "scenario_id": "d06d27538636a32f9f946c787ebc1fac8998512d1d4ca814cec0e6004b9f1981",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.75328790480271,
+        "fuel_temperature_K": 570.7585418447852,
+        "moderator_temperature_K": 559.1609514541924,
+        "coolant_pressure_MPa": 15.316474067047238,
+        "elemental_boron_ppm": 399.51787255704403,
+        "pin_pitch_cm": 1.2559468781016767,
+        "pellet_radius_cm": 0.39090239695739004,
+        "insertion_percent": 79.87740896642208
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200028
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0008",
+      "scenario_id": "07fa1db1d06d19e927207e57b6c776ebbc3713c22e5d92399d4ea1f68e63979c",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.615156419016421,
+        "fuel_temperature_K": 575.0947085060179,
+        "moderator_temperature_K": 572.019351053983,
+        "coolant_pressure_MPa": 15.864805487915874,
+        "elemental_boron_ppm": 238.43175969086587,
+        "pin_pitch_cm": 1.2596720948256552,
+        "pellet_radius_cm": 0.39131527445279063,
+        "insertion_percent": 17.660696804523468
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200032
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0009",
+      "scenario_id": "59bf8548ace851bfff3754665e96b03e197544a7597628954062765fa1f81a53",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0445921666920186,
+        "fuel_temperature_K": 575.8727016709745,
+        "moderator_temperature_K": 557.932066436857,
+        "coolant_pressure_MPa": 15.100183895789087,
+        "elemental_boron_ppm": 880.4021028103307,
+        "pin_pitch_cm": 1.25333650726825,
+        "pellet_radius_cm": 0.390118778240867,
+        "insertion_percent": 35.36434452980757
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200036
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0010",
+      "scenario_id": "95337dac9ea677ca77d2cd53cb8d8a757a883ae45206279f867483f8ffe3ebd8",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.532190602179617,
+        "fuel_temperature_K": 570.2869926989079,
+        "moderator_temperature_K": 575.8251404426992,
+        "coolant_pressure_MPa": 15.584994520060718,
+        "elemental_boron_ppm": 675.398139632307,
+        "pin_pitch_cm": 1.2522968088835478,
+        "pellet_radius_cm": 0.39209844011813405,
+        "insertion_percent": 73.34294486790895
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200040
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0011",
+      "scenario_id": "9ac2d117bcb4aa5935e909bf31ae3279f4f90d2deb322c47aaaa425a0f2e33e0",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.829196128435433,
+        "fuel_temperature_K": 566.9434102848172,
+        "moderator_temperature_K": 566.067636910826,
+        "coolant_pressure_MPa": 15.388488720171154,
+        "elemental_boron_ppm": 209.43629380781204,
+        "pin_pitch_cm": 1.2563295903988183,
+        "pellet_radius_cm": 0.3924980889214203,
+        "insertion_percent": 64.88017346709967
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200044
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0012",
+      "scenario_id": "dd034d3de6c084001f39ba0adcb54c5e7c1a737cce066fa857764dfc0f08c85a",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6802152887918056,
+        "fuel_temperature_K": 571.357090998441,
+        "moderator_temperature_K": 563.9407812096179,
+        "coolant_pressure_MPa": 15.933905280195177,
+        "elemental_boron_ppm": 367.546085617505,
+        "pin_pitch_cm": 1.2580346520058812,
+        "pellet_radius_cm": 0.39036152078770103,
+        "insertion_percent": 27.877371944487095
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200048
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0013",
+      "scenario_id": "cdfdc3c2fbc8b69f99616bb650f2a85dd6258425dc632623b5d7ed441d26b829",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.961810542177409,
+        "fuel_temperature_K": 569.6654207110405,
+        "moderator_temperature_K": 561.0764103233814,
+        "coolant_pressure_MPa": 15.795471633784473,
+        "elemental_boron_ppm": 524.5440929196775,
+        "pin_pitch_cm": 1.2682394935190677,
+        "pellet_radius_cm": 0.3941410162020475,
+        "insertion_percent": 52.87493942305446
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200052
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0014",
+      "scenario_id": "7fe9fa0aca0b7cd6cb6c8224d839cb381e5c33153ac859e28e7651809f411881",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.3615670766681434,
+        "fuel_temperature_K": 574.0015868507326,
+        "moderator_temperature_K": 568.9307869076729,
+        "coolant_pressure_MPa": 15.280327967368066,
+        "elemental_boron_ppm": 852.2522487211972,
+        "pin_pitch_cm": 1.26739382263273,
+        "pellet_radius_cm": 0.3936207072949037,
+        "insertion_percent": 39.87802853807807
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200056
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0015",
+      "scenario_id": "cf5cd42da943f6b9b9b2382dec71b0c3892d54dda655a8b1527d6783ec5fb490",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8138344985432924,
+        "fuel_temperature_K": 573.238571960479,
+        "moderator_temperature_K": 572.9229872152209,
+        "coolant_pressure_MPa": 15.693151391111314,
+        "elemental_boron_ppm": 336.7787386290729,
+        "pin_pitch_cm": 1.261466961260885,
+        "pellet_radius_cm": 0.3933977539651096,
+        "insertion_percent": 48.34537757560611
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200060
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0016",
+      "scenario_id": "9e1494f9e331be99283a13ef5fd095927064a8fa52c6f0b7f5f4dd3e12686e4a",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5769144831225277,
+        "fuel_temperature_K": 567.5741277113557,
+        "moderator_temperature_K": 560.835440479219,
+        "coolant_pressure_MPa": 15.23861379455775,
+        "elemental_boron_ppm": 53.582552494481206,
+        "pin_pitch_cm": 1.2628972811438144,
+        "pellet_radius_cm": 0.39376125319395217,
+        "insertion_percent": 60.36648964509368
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200064
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0017",
+      "scenario_id": "261ea973d613032374126d1d75301e805ba6bc2746fc71f703887410ca4c32cc",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.058493224810809,
+        "fuel_temperature_K": 572.2579195201397,
+        "moderator_temperature_K": 563.4310974217951,
+        "coolant_pressure_MPa": 15.368068418465555,
+        "elemental_boron_ppm": 159.81987265404314,
+        "pin_pitch_cm": 1.2646422938816249,
+        "pellet_radius_cm": 0.39213957903441043,
+        "insertion_percent": 85.59343256056309
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200068
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0018",
+      "scenario_id": "979d2aba509670e341bf40e5b2c07863d41bae21d681797b01f1ef6fc09247c4",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.452395659312606,
+        "fuel_temperature_K": 567.9216003082693,
+        "moderator_temperature_K": 570.5629164017737,
+        "coolant_pressure_MPa": 15.821749622933567,
+        "elemental_boron_ppm": 485.74691985268146,
+        "pin_pitch_cm": 1.2609939211793244,
+        "pellet_radius_cm": 0.39001827922649684,
+        "insertion_percent": 22.78582528233528
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200072
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0019",
+      "scenario_id": "8494a5882e37dda747094dcebbf87922240e28caea25057226660b1913a8a4c5",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.910528625268489,
+        "fuel_temperature_K": 568.682019341737,
+        "moderator_temperature_K": 571.5839245580137,
+        "coolant_pressure_MPa": 15.144285361282527,
+        "elemental_boron_ppm": 945.0437556719407,
+        "pin_pitch_cm": 1.2650665309280158,
+        "pellet_radius_cm": 0.3903999165305868,
+        "insertion_percent": 15.431581065058708
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200076
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0020",
+      "scenario_id": "9f176734bc0b38ad404b10c6cfa04adb681869eef3b186cef2c7092a0b4424ec",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.667754509858787,
+        "fuel_temperature_K": 574.3463104441762,
+        "moderator_temperature_K": 558.6564366184175,
+        "coolant_pressure_MPa": 15.658332294784486,
+        "elemental_boron_ppm": 664.1065829666331,
+        "pin_pitch_cm": 1.2692996953800322,
+        "pellet_radius_cm": 0.3923655498586595,
+        "insertion_percent": 77.65401303768158
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200080
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0021",
+      "scenario_id": "be32245c28d2f99037b89b6ea8174376867a8bff9d1101fecf3beb9f301a0e65",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9479268290102483,
+        "fuel_temperature_K": 566.0530872307718,
+        "moderator_temperature_K": 556.5757608637214,
+        "coolant_pressure_MPa": 15.547731096856296,
+        "elemental_boron_ppm": 271.9278879929334,
+        "pin_pitch_cm": 1.259426845703274,
+        "pellet_radius_cm": 0.3937422260269523,
+        "insertion_percent": 2.6534893549978733
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200084
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0022",
+      "scenario_id": "a2a5a1a69fbdcc5cfaf618389509f3947bfac2550bcb2aba4c44365fb4ed7dab",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4413900933228434,
+        "fuel_temperature_K": 571.6386429071426,
+        "moderator_temperature_K": 573.6682625338435,
+        "coolant_pressure_MPa": 15.00145812984556,
+        "elemental_boron_ppm": 65.14281621202826,
+        "pin_pitch_cm": 1.2562093693576752,
+        "pellet_radius_cm": 0.3941209745081142,
+        "insertion_percent": 90.43057905510068
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200088
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0023",
+      "scenario_id": "ba1750e5913f4c4efd7e7921e2fa5f34007b3097604b32d06e280a817fd46666",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.732519346661866,
+        "fuel_temperature_K": 574.9747515693307,
+        "moderator_temperature_K": 568.4395656585693,
+        "coolant_pressure_MPa": 15.964573091827333,
+        "elemental_boron_ppm": 573.9513162989169,
+        "pin_pitch_cm": 1.2502417745813728,
+        "pellet_radius_cm": 0.39387513644061983,
+        "insertion_percent": 97.7863491512835
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200092
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0024",
+      "scenario_id": "56ca118fc8c4488955f30c4495d7a376ffb0a11afaba4c9519e6306abaf9f4e7",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5894033358432353,
+        "fuel_temperature_K": 570.560917634517,
+        "moderator_temperature_K": 565.55078586936,
+        "coolant_pressure_MPa": 15.478665749542415,
+        "elemental_boron_ppm": 734.320121537894,
+        "pin_pitch_cm": 1.254124451726675,
+        "pellet_radius_cm": 0.3933407799107954,
+        "insertion_percent": 10.594434756785631
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200096
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0025",
+      "scenario_id": "821da51930e140519432a21d4511ce555b96abb8f8f0a657aea1f4e301ae9b5b",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.024202674534172,
+        "fuel_temperature_K": 569.7763632647693,
+        "moderator_temperature_K": 569.747187294066,
+        "coolant_pressure_MPa": 15.74340176768601,
+        "elemental_boron_ppm": 97.0839350251481,
+        "pin_pitch_cm": 1.2579454290680587,
+        "pellet_radius_cm": 0.3946544683352113,
+        "insertion_percent": 42.43367938324809
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200100
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0026",
+      "scenario_id": "04b24ccb2d77db13b186bedf1a46dbda2ebeff7ac5ad1398574930a2440863a3",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.505351735651493,
+        "fuel_temperature_K": 575.4406548887491,
+        "moderator_temperature_K": 561.8249514177442,
+        "coolant_pressure_MPa": 15.195922954007983,
+        "elemental_boron_ppm": 300.8945163572207,
+        "pin_pitch_cm": 1.2564357508905233,
+        "pellet_radius_cm": 0.39256191049236805,
+        "insertion_percent": 55.43707748875022
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200104
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0027",
+      "scenario_id": "ab05e53e0c7489d632449aabea9cf7e31392bbbeadfd91c0e8427da672fe066e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8440880560316146,
+        "fuel_temperature_K": 571.1647574827075,
+        "moderator_temperature_K": 560.3413063138723,
+        "coolant_pressure_MPa": 15.767971871420741,
+        "elemental_boron_ppm": 764.2379249213263,
+        "pin_pitch_cm": 1.2523444468528033,
+        "pellet_radius_cm": 0.3929636499192566,
+        "insertion_percent": 56.34599132463336
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200108
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0028",
+      "scenario_id": "f21cf3826fecc3e748a4910b6664d0aec93add326aa0f329d462d0966ae1fad3",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.71182211432606,
+        "fuel_temperature_K": 566.8284387923777,
+        "moderator_temperature_K": 572.4771798998117,
+        "coolant_pressure_MPa": 15.285130994394422,
+        "elemental_boron_ppm": 604.9412600928918,
+        "pin_pitch_cm": 1.2532670489326119,
+        "pellet_radius_cm": 0.394899393315427,
+        "insertion_percent": 44.318393524736166
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200112
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0029",
+      "scenario_id": "129d6de11acc1155aad15a5fc1771cd968eb8cffa29f9e3896934ffb431dc25d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9941884357482196,
+        "fuel_temperature_K": 573.5690897554159,
+        "moderator_temperature_K": 575.3525217659771,
+        "coolant_pressure_MPa": 15.423068387433887,
+        "elemental_boron_ppm": 456.7505949642509,
+        "pin_pitch_cm": 1.2630034374631942,
+        "pellet_radius_cm": 0.39117911969777197,
+        "insertion_percent": 69.3193955346942
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200116
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0030",
+      "scenario_id": "2e110bfef4f84fc95a5b7bbcea05557758ee28444e8a2708398436edacf2e8f4",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.375685119908303,
+        "fuel_temperature_K": 569.1552564911544,
+        "moderator_temperature_K": 557.4696264453232,
+        "coolant_pressure_MPa": 15.875635148957372,
+        "elemental_boron_ppm": 127.84894108772278,
+        "pin_pitch_cm": 1.2613777424953878,
+        "pellet_radius_cm": 0.39158649449236693,
+        "insertion_percent": 31.346515007317066
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200120
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0031",
+      "scenario_id": "455219de33fdf3b71ed1a1d1c62c35f84f613d67f19c09cf8424d7ab9bf9a132",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.78767514731735,
+        "fuel_temperature_K": 567.4599313773215,
+        "moderator_temperature_K": 564.7356672994792,
+        "coolant_pressure_MPa": 15.088263290002942,
+        "elemental_boron_ppm": 633.0869426485151,
+        "pin_pitch_cm": 1.267324358932674,
+        "pellet_radius_cm": 0.3913608455518261,
+        "insertion_percent": 30.436075292527676
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200124
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0032",
+      "scenario_id": "ef5bc471c1ba394156f80291cbfc64628021a50628418cd645428604e42be9bb",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.555842659343034,
+        "fuel_temperature_K": 573.0454877242446,
+        "moderator_temperature_K": 566.8328094892204,
+        "coolant_pressure_MPa": 15.605468390509486,
+        "elemental_boron_ppm": 915.0961395353079,
+        "pin_pitch_cm": 1.2682871368527413,
+        "pellet_radius_cm": 0.39079655973240734,
+        "insertion_percent": 67.43315551429987
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200128
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0033",
+      "scenario_id": "69bfb272d8812464ea4739f4121a4f538013bf1393e072b5206fd61bd78ce65c",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0936956339515747,
+        "fuel_temperature_K": 574.1603801809251,
+        "moderator_temperature_K": 566.9613739326596,
+        "coolant_pressure_MPa": 15.83683003950864,
+        "elemental_boron_ppm": 286.0750536667183,
+        "pin_pitch_cm": 1.2558554703742266,
+        "pellet_radius_cm": 0.3903833231702447,
+        "insertion_percent": 83.56070583686233
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200132
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0034",
+      "scenario_id": "1e5a3b6d4426ebbfeafe963b4d64f3d80908636fc7c3117d74cfd3526cdbd0cc",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4876889059320093,
+        "fuel_temperature_K": 568.5740614533424,
+        "moderator_temperature_K": 564.2201397791505,
+        "coolant_pressure_MPa": 15.352995627559721,
+        "elemental_boron_ppm": 111.8829341372475,
+        "pin_pitch_cm": 1.259775404073298,
+        "pellet_radius_cm": 0.3924759096326307,
+        "insertion_percent": 20.556927751749754
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200136
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0035",
+      "scenario_id": "5fa5cf7585fd9219d1afc5af5d4db8ffdf13c77a3ef69f6bfe2afb0aa82fdd0e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.875509366299957,
+        "fuel_temperature_K": 568.0503002777696,
+        "moderator_temperature_K": 557.5751335769892,
+        "coolant_pressure_MPa": 15.675478436984122,
+        "elemental_boron_ppm": 589.4992745714262,
+        "pin_pitch_cm": 1.2538485443405807,
+        "pellet_radius_cm": 0.3920765978004784,
+        "insertion_percent": 16.195528116077185
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200140
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0036",
+      "scenario_id": "cd7e088309fc01466ff3d5ab7155d02021cc5aeaf6b95ed799ddfb18a1873c08",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6326444134116174,
+        "fuel_temperature_K": 572.4645919390023,
+        "moderator_temperature_K": 574.8527276366949,
+        "coolant_pressure_MPa": 15.12713158596307,
+        "elemental_boron_ppm": 779.640850215219,
+        "pin_pitch_cm": 1.2505132569558919,
+        "pellet_radius_cm": 0.390140844876878,
+        "insertion_percent": 78.22198001667857
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200144
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0037",
+      "scenario_id": "f5f4526de191e5f6bfdabd19c1ab5ec42c4f37a8822eca3f566a1cbb69d77887",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9128166934475304,
+        "fuel_temperature_K": 570.4360072910786,
+        "moderator_temperature_K": 572.5669697709382,
+        "coolant_pressure_MPa": 15.01653861347586,
+        "elemental_boron_ppm": 143.00734223797917,
+        "pin_pitch_cm": 1.2607180900499224,
+        "pellet_radius_cm": 0.39378308837767695,
+        "insertion_percent": 3.21983490139246
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200148
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0038",
+      "scenario_id": "1a887bef82a3d780455b6db8b82fba50ed12b7c09c01ca97f1022c85018d384f",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.406370795238763,
+        "fuel_temperature_K": 574.7715636752546,
+        "moderator_temperature_K": 559.8645534403622,
+        "coolant_pressure_MPa": 15.532658238895237,
+        "elemental_boron_ppm": 441.5717447642237,
+        "pin_pitch_cm": 1.264912784397602,
+        "pellet_radius_cm": 0.39337568496353925,
+        "insertion_percent": 91.19309540838003
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200152
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0039",
+      "scenario_id": "9e327f1806e6db7296aa27dd9216ab110df2b609dad11aa28e540f52852b8f7b",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.76781254298985,
+        "fuel_temperature_K": 571.8234919793904,
+        "moderator_temperature_K": 561.9698423556983,
+        "coolant_pressure_MPa": 15.495811824686825,
+        "elemental_boron_ppm": 930.613920930773,
+        "pin_pitch_cm": 1.2689455675520003,
+        "pellet_radius_cm": 0.39359890727791935,
+        "insertion_percent": 95.55907268077135
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200156
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0040",
+      "scenario_id": "ab3f68adf5f733110746bc2baa5baa2349a5fb42395d4a3e7e3c76d60714746f",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.624605694692582,
+        "fuel_temperature_K": 566.159658677876,
+        "moderator_temperature_K": 569.2080094330013,
+        "coolant_pressure_MPa": 15.947419383563101,
+        "elemental_boron_ppm": 617.5301155541092,
+        "pin_pitch_cm": 1.2654162337444723,
+        "pellet_radius_cm": 0.39416320262476806,
+        "insertion_percent": 8.563138358294964
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200160
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0041",
+      "scenario_id": "24554879e49db5530e96062ea8ba6ec86226a5a17e9364675b4013afd2e344c1",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0360583764500917,
+        "fuel_temperature_K": 566.6434624642134,
+        "moderator_temperature_K": 565.7384002245963,
+        "coolant_pressure_MPa": 15.212101995944977,
+        "elemental_boron_ppm": 470.71598565671593,
+        "pin_pitch_cm": 1.261575772985816,
+        "pellet_radius_cm": 0.39282017854508017,
+        "insertion_percent": 38.41179013252258
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200164
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0042",
+      "scenario_id": "94d25bd819d1f79aae304095c096431b1b6070e4bc4cbf0a4ee07091d7a657c6",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5171166000887752,
+        "fuel_temperature_K": 571.0577536039054,
+        "moderator_temperature_K": 568.0212385989726,
+        "coolant_pressure_MPa": 15.727230351418257,
+        "elemental_boron_ppm": 174.88986707758158,
+        "pin_pitch_cm": 1.2628101371601224,
+        "pellet_radius_cm": 0.39494146880693737,
+        "insertion_percent": 51.220543310046196
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200168
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0043",
+      "scenario_id": "f00fb14c57a62f21a89b8231e2bcdd610b99ab5a304b4caa616e9fcc144eb792",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8324154148809613,
+        "fuel_temperature_K": 575.5660364069045,
+        "moderator_temperature_K": 573.871576603502,
+        "coolant_pressure_MPa": 15.299225386232138,
+        "elemental_boron_ppm": 648.459634766914,
+        "pin_pitch_cm": 1.26871906561777,
+        "pellet_radius_cm": 0.39456226772163067,
+        "insertion_percent": 62.02728524804115
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200172
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0044",
+      "scenario_id": "d7eb8338d00f33bbb75bdcefdb56a0af4a0bfac2562562c0ab4487ba216f926e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7002403106540442,
+        "fuel_temperature_K": 569.9797171577811,
+        "moderator_temperature_K": 556.1344095729291,
+        "coolant_pressure_MPa": 15.753869846463203,
+        "elemental_boron_ppm": 960.7111674500629,
+        "pin_pitch_cm": 1.2668974656052887,
+        "pellet_radius_cm": 0.3925966629944742,
+        "insertion_percent": 49.805233255028725
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200176
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0045",
+      "scenario_id": "36a62dc0bfd17fd7eaebbd803e7de31301f7e95f15ec44f92b75a82b1961d5a4",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.982606682367623,
+        "fuel_temperature_K": 572.9166479818523,
+        "moderator_temperature_K": 558.8827921673656,
+        "coolant_pressure_MPa": 15.891814272850752,
+        "elemental_boron_ppm": 80.08961509913206,
+        "pin_pitch_cm": 1.2568680610880256,
+        "pellet_radius_cm": 0.3912980168685317,
+        "insertion_percent": 74.80766596272588
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200180
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0046",
+      "scenario_id": "eefd687d0d8e26e68a347205f29dab6ac64542b5fc0572135523a4555f57795c",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.364012529049069,
+        "fuel_temperature_K": 567.2528140097857,
+        "moderator_temperature_K": 571.1268562301993,
+        "coolant_pressure_MPa": 15.406896889209747,
+        "elemental_boron_ppm": 257.02013480477035,
+        "pin_pitch_cm": 1.2575178490579129,
+        "pellet_radius_cm": 0.39091927793342623,
+        "insertion_percent": 37.029430363327265
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200184
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0047",
+      "scenario_id": "203852bbc9a704ad1d33a3aa7cdc245ea032500a8aab578d11a0d12cb3f07a75",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.79944005087018,
+        "fuel_temperature_K": 569.341669254005,
+        "moderator_temperature_K": 570.726880043745,
+        "coolant_pressure_MPa": 15.619562700390816,
+        "elemental_boron_ppm": 749.632809497416,
+        "pin_pitch_cm": 1.2534645454026758,
+        "pellet_radius_cm": 0.3911626789625734,
+        "insertion_percent": 26.218110788613558
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200188
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0048",
+      "scenario_id": "450f728065f1f52896f958c027053396fda770acad741bd466ca5329d4e96974",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.567698400374502,
+        "fuel_temperature_K": 573.6772249676287,
+        "moderator_temperature_K": 563.0290964841843,
+        "coolant_pressure_MPa": 15.074161347001791,
+        "elemental_boron_ppm": 558.6590773891658,
+        "pin_pitch_cm": 1.252151985820383,
+        "pellet_radius_cm": 0.39169700689148157,
+        "insertion_percent": 63.409645203500986
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200192
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0049",
+      "scenario_id": "2af33cff5b419e08b91f98a9c520e8191bdeb3b0305c886d1ac80a18ab5800c4",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.073447066731751,
+        "fuel_temperature_K": 569.0063849501312,
+        "moderator_temperature_K": 560.6100004576147,
+        "coolant_pressure_MPa": 15.444584637880325,
+        "elemental_boron_ppm": 690.4290810925886,
+        "pin_pitch_cm": 1.2504656043834985,
+        "pellet_radius_cm": 0.39492154080886394,
+        "insertion_percent": 88.97007945924997
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200196
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0050",
+      "scenario_id": "bca32c34e0fc11f3cc5b2bd7ed5ade883a77a851e83707725ff602b1f8025ad1",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.460706298146397,
+        "fuel_temperature_K": 574.670065626502,
+        "moderator_temperature_K": 573.3815814219415,
+        "coolant_pressure_MPa": 15.991086553782225,
+        "elemental_boron_ppm": 865.3321156511083,
+        "pin_pitch_cm": 1.2539180166833104,
+        "pellet_radius_cm": 0.39294188845902683,
+        "insertion_percent": 0.9903332218527794
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200200
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0051",
+      "scenario_id": "d18900a519044bc6bc3e93fcb772c867de5bffc04834181b100add2fe9f551af",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8902689911425115,
+        "fuel_temperature_K": 572.5792297944427,
+        "moderator_temperature_K": 568.7652973867953,
+        "coolant_pressure_MPa": 15.043061580508947,
+        "elemental_boron_ppm": 383.1930410815403,
+        "pin_pitch_cm": 1.259864632077515,
+        "pellet_radius_cm": 0.3925398029340431,
+        "insertion_percent": 12.251000292599201
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200204
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0052",
+      "scenario_id": "fa14b92a0e9abf6ac0981d0a4a1ad88711e0e863f9866722870e8ecba6fcddeb",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6643807253800333,
+        "fuel_temperature_K": 568.2435208596289,
+        "moderator_temperature_K": 561.4774957336485,
+        "coolant_pressure_MPa": 15.528831526637077,
+        "elemental_boron_ppm": 193.76888929400593,
+        "pin_pitch_cm": 1.2557493054121733,
+        "pellet_radius_cm": 0.3946763424482197,
+        "insertion_percent": 99.25342183560133
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200208
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0053",
+      "scenario_id": "b1e212f0f67c231e1d55cb584e21ea7a4dabc2ebfcd6d0ac45d87d00075abce6",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.94524678112939,
+        "fuel_temperature_K": 575.2820236831903,
+        "moderator_temperature_K": 563.7546927332878,
+        "coolant_pressure_MPa": 15.639921974390745,
+        "elemental_boron_ppm": 837.3054425697774,
+        "pin_pitch_cm": 1.2654857019148766,
+        "pellet_radius_cm": 0.3908186649251729,
+        "insertion_percent": 24.25394570454955
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200212
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0054",
+      "scenario_id": "e03b475f32803ddf0eb833e96631e7a577c96393159b72958bf402ed37b58829",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4204394606873394,
+        "fuel_temperature_K": 570.8675794713199,
+        "moderator_temperature_K": 566.4868794977665,
+        "coolant_pressure_MPa": 15.18637803196907,
+        "elemental_boron_ppm": 539.4518388435245,
+        "pin_pitch_cm": 1.268897919151932,
+        "pellet_radius_cm": 0.3913389643048868,
+        "insertion_percent": 87.25200248882174
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200216
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0055",
+      "scenario_id": "bf99014936bb4bc4eef07470c97bd0daca76175edc5d91e5ae035f3b97ae633e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7416152636520565,
+        "fuel_temperature_K": 566.3524283505976,
+        "moderator_temperature_K": 575.6209108456969,
+        "coolant_pressure_MPa": 15.84777383506298,
+        "elemental_boron_ppm": 38.269857270643115,
+        "pin_pitch_cm": 1.2648066140711307,
+        "pellet_radius_cm": 0.3915643541328609,
+        "insertion_percent": 75.98980953916907
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200220
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0056",
+      "scenario_id": "88a15ab6bed66bb6aeea5e3881a5d414fef3001db8951c3365055d060db2c49d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6035746153444053,
+        "fuel_temperature_K": 571.9385944530368,
+        "moderator_temperature_K": 558.371891848743,
+        "coolant_pressure_MPa": 15.33349808678031,
+        "elemental_boron_ppm": 352.070970274508,
+        "pin_pitch_cm": 1.2608073234185577,
+        "pellet_radius_cm": 0.3912008835235611,
+        "insertion_percent": 13.969077449291945
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200224
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0057",
+      "scenario_id": "3419f13fe9d51d13d36a1acbe21060dbbb949bb351af394a02d08052c873f733",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0094820311293007,
+        "fuel_temperature_K": 571.4848504066467,
+        "moderator_temperature_K": 571.9310870617628,
+        "coolant_pressure_MPa": 15.568945159204304,
+        "elemental_boron_ppm": 509.4447733601555,
+        "pin_pitch_cm": 1.2671234081871807,
+        "pellet_radius_cm": 0.3923485903162509,
+        "insertion_percent": 33.002826292067766
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200228
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0058",
+      "scenario_id": "75c2f3d366581526a29ccd0eb7c62a9380656c14dc03b55079ab4049e4067924",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4971713040955366,
+        "fuel_temperature_K": 567.1491421423852,
+        "moderator_temperature_K": 559.6386198550463,
+        "coolant_pressure_MPa": 15.116240882314742,
+        "elemental_boron_ppm": 806.464273785241,
+        "pin_pitch_cm": 1.2685152485780418,
+        "pellet_radius_cm": 0.3904171003168449,
+        "insertion_percent": 70.78678170219064
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200232
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0059",
+      "scenario_id": "4f8168a1ead3835b9d7030254b1692b6d92235b197d51e113734d6639a68e1dc",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8644893247634173,
+        "fuel_temperature_K": 570.0995043702424,
+        "moderator_temperature_K": 562.5275994315743,
+        "coolant_pressure_MPa": 15.9196811998263,
+        "elemental_boron_ppm": 320.27862647082657,
+        "pin_pitch_cm": 1.2625476545467973,
+        "pellet_radius_cm": 0.3900351988337934,
+        "insertion_percent": 65.97140925005078
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200236
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0060",
+      "scenario_id": "7e8f8f1bf0bbf97acf4137c4009baae62957128b29a1b43e22270a09eb685f54",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7154176476411522,
+        "fuel_temperature_K": 575.7631857171655,
+        "moderator_temperature_K": 570.2933185771108,
+        "coolant_pressure_MPa": 15.402705167420208,
+        "elemental_boron_ppm": 9.213966806419194,
+        "pin_pitch_cm": 1.2618210128694773,
+        "pellet_radius_cm": 0.3921222825953737,
+        "insertion_percent": 28.774153534322977
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200240
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0061",
+      "scenario_id": "b5043baeebcb5f1f020c60888e3b742481f556e16ac56ad2910b2aa35fdda263",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9970129513181747,
+        "fuel_temperature_K": 567.7580481432378,
+        "moderator_temperature_K": 567.5363730303943,
+        "coolant_pressure_MPa": 15.264278554357588,
+        "elemental_boron_ppm": 896.2624902371317,
+        "pin_pitch_cm": 1.2519481741450726,
+        "pellet_radius_cm": 0.39332386266905817,
+        "insertion_percent": 53.77315133810043
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200244
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0062",
+      "scenario_id": "c4984e5e530e8d1014d1b2f7b0e3e49b595abd1b7e60acc9decc3472d6381433",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.3968603232875467,
+        "fuel_temperature_K": 573.3442147672176,
+        "moderator_temperature_K": 565.2833244614303,
+        "coolant_pressure_MPa": 15.811528672464192,
+        "elemental_boron_ppm": 720.5254686065018,
+        "pin_pitch_cm": 1.2536904826201498,
+        "pellet_radius_cm": 0.3938924400135875,
+        "insertion_percent": 40.97088538110256
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200248
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0063",
+      "scenario_id": "718f02445538b04d81de1fd7b6f98660eb277674229239622a207fa39b87b2e9",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7788152395747603,
+        "fuel_temperature_K": 573.8751446679235,
+        "moderator_temperature_K": 556.922007728368,
+        "coolant_pressure_MPa": 15.224389766342938,
+        "elemental_boron_ppm": 222.91398555971682,
+        "pin_pitch_cm": 1.2577630931138992,
+        "pellet_radius_cm": 0.39413792691659183,
+        "insertion_percent": 45.787783712148666
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200252
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0064",
+      "scenario_id": "db8bfa43c2b898ab1dd3ccc043dfd65744aeed225faf0e39210b54e53f9c466e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.541804386675358,
+        "fuel_temperature_K": 569.4607009775937,
+        "moderator_temperature_K": 574.6489197798073,
+        "coolant_pressure_MPa": 15.707367786206305,
+        "elemental_boron_ppm": 415.074706915766,
+        "pin_pitch_cm": 1.2566055743023754,
+        "pellet_radius_cm": 0.39372503987513485,
+        "insertion_percent": 58.00334997475147
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200256
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0065",
+      "scenario_id": "5c9648a900cf0faea7389b4f5ea660cc4adc2a8fe74287a37756ead7941e2da2",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0792559184134007,
+        "fuel_temperature_K": 571.7204948551953,
+        "moderator_temperature_K": 556.295232962817,
+        "coolant_pressure_MPa": 15.644753067754209,
+        "elemental_boron_ppm": 480.9395062504336,
+        "pin_pitch_cm": 1.2679477097652854,
+        "pellet_radius_cm": 0.3940243452833966,
+        "insertion_percent": 63.480802811682224
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200260
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0066",
+      "scenario_id": "6762a8232ebf1bd9167cbb0e622bcf7c91772d59a64ac6146663dcd2dab34943",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.478325094934553,
+        "fuel_temperature_K": 566.1347859576344,
+        "moderator_temperature_K": 574.0269059352577,
+        "coolant_pressure_MPa": 15.161760139279068,
+        "elemental_boron_ppm": 153.23129596654326,
+        "pin_pitch_cm": 1.2664380478300155,
+        "pellet_radius_cm": 0.3931921061873436,
+        "insertion_percent": 26.478095911443233
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200264
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0067",
+      "scenario_id": "311421fc93174cd4ab995abe644409a1dad6b34b122bd2e700983a4dc3e248c9",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.884461391158402,
+        "fuel_temperature_K": 570.6452061831951,
+        "moderator_temperature_K": 568.1582655794919,
+        "coolant_pressure_MPa": 15.874402078799903,
+        "elemental_boron_ppm": 668.7048605410382,
+        "pin_pitch_cm": 1.2623470523953437,
+        "pellet_radius_cm": 0.3935932769952342,
+        "insertion_percent": 36.763726361095905
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200268
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0068",
+      "scenario_id": "254ddb2e96d4ad75792ddd33e3a3b7915c88a0a74a3720eb76f18fec8024e993",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.646763895545155,
+        "fuel_temperature_K": 575.0588869713247,
+        "moderator_temperature_K": 565.9102205224335,
+        "coolant_pressure_MPa": 15.327137305401266,
+        "elemental_boron_ppm": 951.9009921932593,
+        "pin_pitch_cm": 1.2632696313783527,
+        "pellet_radius_cm": 0.39426984603516757,
+        "insertion_percent": 74.74223356693983
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200272
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0069",
+      "scenario_id": "445dbefd16d4e0f8eb46a27eb3718f4fbd51de7e07755f6cd98adbf68c4fb57b",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.927628157567233,
+        "fuel_temperature_K": 567.9961324706674,
+        "moderator_temperature_K": 563.1508648246527,
+        "coolant_pressure_MPa": 15.46507506351918,
+        "elemental_boron_ppm": 64.14393461309373,
+        "pin_pitch_cm": 1.253005737233907,
+        "pellet_radius_cm": 0.39054886789061133,
+        "insertion_percent": 49.741708394140005
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200276
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0070",
+      "scenario_id": "e643ed0957cd3ce01fb321fd4be7456df2d02dd6de0182e231289dc104249b9f",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4146307822316886,
+        "fuel_temperature_K": 572.3322985358536,
+        "moderator_temperature_K": 570.9212834984064,
+        "coolant_pressure_MPa": 15.982066958211362,
+        "elemental_boron_ppm": 269.14795227348804,
+        "pin_pitch_cm": 1.2513800203613936,
+        "pellet_radius_cm": 0.39221667589154097,
+        "insertion_percent": 61.762725841253996
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200280
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0071",
+      "scenario_id": "c309529d062bf0ae6cb8736a29eeb719dc295e860a23f3a5b15a6561ae5ba043",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7592322778888048,
+        "fuel_temperature_K": 574.4184060059488,
+        "moderator_temperature_K": 571.302938260138,
+        "coolant_pressure_MPa": 15.05409915652126,
+        "elemental_boron_ppm": 735.1097436156124,
+        "pin_pitch_cm": 1.2573269454017282,
+        "pellet_radius_cm": 0.39199037248268725,
+        "insertion_percent": 51.478621270507574
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200284
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0072",
+      "scenario_id": "c2f93e089ce900333491076f6a76f97919fd15e2c32c2dc7d31a6b4dca8fcfb5",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6093823997303844,
+        "fuel_temperature_K": 568.7539616823196,
+        "moderator_temperature_K": 559.0155383422971,
+        "coolant_pressure_MPa": 15.506819042377174,
+        "elemental_boron_ppm": 577.00000628829,
+        "pin_pitch_cm": 1.2582897383719682,
+        "pellet_radius_cm": 0.39016695047263056,
+        "insertion_percent": 38.48180351778865
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200288
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0073",
+      "scenario_id": "2f80e47d9410c3e675d9a4f2268a265c526bea53a219987ecc0e71734644132f",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.05054960437119,
+        "fuel_temperature_K": 569.2395870611072,
+        "moderator_temperature_K": 574.998903632164,
+        "coolant_pressure_MPa": 15.271372208371758,
+        "elemental_boron_ppm": 300.107168010436,
+        "pin_pitch_cm": 1.2546396691165864,
+        "pellet_radius_cm": 0.3915197020117194,
+        "insertion_percent": 8.296313602477312
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200292
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0074",
+      "scenario_id": "dc2d74b300442d45bafe746bd67369e9062f6c2b446ca63fef43cc419c46fe08",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5264289322309197,
+        "fuel_temperature_K": 573.6532683707774,
+        "moderator_temperature_K": 557.7451100051403,
+        "coolant_pressure_MPa": 15.785632347688079,
+        "elemental_boron_ppm": 94.03295677620918,
+        "pin_pitch_cm": 1.2509913579560816,
+        "pellet_radius_cm": 0.39063808345701545,
+        "insertion_percent": 95.49480834975839
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200296
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0075",
+      "scenario_id": "2d9b9e3a5b65434a9a04eacab2c3f01c103713b00d79f694dbd592b674566134",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.823423360846937,
+        "fuel_temperature_K": 573.1273721568286,
+        "moderator_temperature_K": 564.3815821632743,
+        "coolant_pressure_MPa": 15.248764028772712,
+        "elemental_boron_ppm": 605.9359065955505,
+        "pin_pitch_cm": 1.2550642691552638,
+        "pellet_radius_cm": 0.39102028938010336,
+        "insertion_percent": 91.26384751871228
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200300
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0076",
+      "scenario_id": "d514dcb484d1479c7c142d9389d1d45d59a9d522a5b058e6b81b507e9d4bdf58",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6861609135754407,
+        "fuel_temperature_K": 567.5416637808084,
+        "moderator_temperature_K": 567.1087791249156,
+        "coolant_pressure_MPa": 15.702292108908296,
+        "elemental_boron_ppm": 767.0220812084153,
+        "pin_pitch_cm": 1.2592973795160651,
+        "pellet_radius_cm": 0.39174509706441313,
+        "insertion_percent": 3.480177465826273
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200304
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0077",
+      "scenario_id": "9ba8d55a6be6625fc1a9c6b5cb5acd31e7476c4fdc3a28be156ea3771d09ad65",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.967755138780922,
+        "fuel_temperature_K": 575.5127835310996,
+        "moderator_temperature_K": 569.393255379051,
+        "coolant_pressure_MPa": 15.591690516099334,
+        "elemental_boron_ppm": 123.25306800194085,
+        "pin_pitch_cm": 1.2694242781586946,
+        "pellet_radius_cm": 0.3931224777596071,
+        "insertion_percent": 78.48117798566818
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200308
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0078",
+      "scenario_id": "16afecd69bc53ffcd4de2b7552ca6881883bb9135502dbf55ce92864c474e18f",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.3557925656437875,
+        "fuel_temperature_K": 569.8483398780227,
+        "moderator_temperature_K": 562.1007679067552,
+        "coolant_pressure_MPa": 15.105935225263238,
+        "elemental_boron_ppm": 449.8909684829414,
+        "pin_pitch_cm": 1.2662067489139737,
+        "pellet_radius_cm": 0.3947407930344343,
+        "insertion_percent": 16.264372691512108
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200312
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0079",
+      "scenario_id": "9e95b54ea674492f29d8e06e52402833021046f164f24a11bf7630d354497f4d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.808071800414473,
+        "fuel_temperature_K": 566.9030135720968,
+        "moderator_temperature_K": 559.9869258739054,
+        "coolant_pressure_MPa": 15.928457165136933,
+        "elemental_boron_ppm": 919.8994487989694,
+        "pin_pitch_cm": 1.260239455588162,
+        "pellet_radius_cm": 0.39449560943525286,
+        "insertion_percent": 20.493807643651962
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200316
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0080",
+      "scenario_id": "46df9b8920b6036a2f7b9bd8ee6a655a4a37ce41b544e3c957d235600b2c7b1e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5828701773658396,
+        "fuel_temperature_K": 571.2391803078353,
+        "moderator_temperature_K": 572.7534258402884,
+        "coolant_pressure_MPa": 15.381970157846808,
+        "elemental_boron_ppm": 639.6796382032335,
+        "pin_pitch_cm": 1.2641221930831672,
+        "pellet_radius_cm": 0.3927203890960664,
+        "insertion_percent": 83.29578824341297
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200320
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0081",
+      "scenario_id": "6a909c1f6566851d310700dd88b5fdb8ec4971a6095219180f0aeb6ee25372fd",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0644490866921843,
+        "fuel_temperature_K": 566.5616278387606,
+        "moderator_temperature_K": 570.1050304099917,
+        "coolant_pressure_MPa": 15.011302689090371,
+        "elemental_boron_ppm": 487.79550057370216,
+        "pin_pitch_cm": 1.2633390950784087,
+        "pellet_radius_cm": 0.390748306363821,
+        "insertion_percent": 58.07486241683364
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200324
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0082",
+      "scenario_id": "a8ec8e5c7b83b434fb9cbde3bfa57ed651d1a232cfe22173d678fc72746499a6",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.44663312882185,
+        "fuel_temperature_K": 572.2259195372462,
+        "moderator_temperature_K": 562.4021765813231,
+        "coolant_pressure_MPa": 15.556689148768783,
+        "elemental_boron_ppm": 816.6970927035436,
+        "pin_pitch_cm": 1.2622994090616704,
+        "pellet_radius_cm": 0.3914688320504502,
+        "insertion_percent": 46.047360729426146
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200328
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0083",
+      "scenario_id": "8d562585653b9a0c8f1b6600452a2904365f1e7df04fd6b0c21cb0f7b8ca0eb0",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9047543042339385,
+        "fuel_temperature_K": 575.1790247708559,
+        "moderator_temperature_K": 559.5095240175724,
+        "coolant_pressure_MPa": 15.46952643059194,
+        "elemental_boron_ppm": 311.459152889438,
+        "pin_pitch_cm": 1.2663318915106356,
+        "pellet_radius_cm": 0.39186783592216673,
+        "insertion_percent": 40.704820957034826
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200332
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0084",
+      "scenario_id": "a142f18b5baa4f005e6dc68aeb659acf202f8f299cbe00e04a395876192312b2",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.673699296452105,
+        "fuel_temperature_K": 570.8427061550319,
+        "moderator_temperature_K": 571.7488939166069,
+        "coolant_pressure_MPa": 15.95442914403975,
+        "elemental_boron_ppm": 29.449894255958498,
+        "pin_pitch_cm": 1.2680369285307824,
+        "pellet_radius_cm": 0.39099170099478214,
+        "insertion_percent": 53.708121459931135
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200336
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0085",
+      "scenario_id": "c2de0938e7558467677cadfea5fb6a4426902a469e68c4be972d344ee27d1c5e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9538726437836886,
+        "fuel_temperature_K": 572.837253831327,
+        "moderator_temperature_K": 574.4996824897826,
+        "coolant_pressure_MPa": 15.815995818004012,
+        "elemental_boron_ppm": 908.3996060304344,
+        "pin_pitch_cm": 1.258242100402713,
+        "pellet_radius_cm": 0.394770644470118,
+        "insertion_percent": 28.71026787906885
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200340
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0086",
+      "scenario_id": "561182cecbe11151ffa46c7565b7e6d9c9916c4b95ac46bb727852398659d4a9",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4356175157241524,
+        "fuel_temperature_K": 568.4234204925597,
+        "moderator_temperature_K": 556.7575149275362,
+        "coolant_pressure_MPa": 15.361367205157876,
+        "elemental_boron_ppm": 704.5890864450485,
+        "pin_pitch_cm": 1.2573964037373662,
+        "pellet_radius_cm": 0.39299116120673716,
+        "insertion_percent": 65.70725198835135
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200344
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0087",
+      "scenario_id": "01288ad1cc125294c6a00986046ff7d1328c76319273eb9c1ad65f8b9be9008c",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.726757844351232,
+        "fuel_temperature_K": 568.9522177390754,
+        "moderator_temperature_K": 565.1151777468622,
+        "coolant_pressure_MPa": 15.664844745770097,
+        "elemental_boron_ppm": 241.24561613425612,
+        "pin_pitch_cm": 1.251469243299216,
+        "pellet_radius_cm": 0.392767629721202,
+        "insertion_percent": 71.04521412402391
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200348
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0088",
+      "scenario_id": "3f10f0c034c9f8d6e67ebac3ce5dcec5c2bc34fbbffb4a1306345f2c80a95a42",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5953609411604703,
+        "fuel_temperature_K": 574.5377740114927,
+        "moderator_temperature_K": 567.393249835819,
+        "coolant_pressure_MPa": 15.149732014164329,
+        "elemental_boron_ppm": 400.5423427093774,
+        "pin_pitch_cm": 1.252899576742202,
+        "pellet_radius_cm": 0.3943914476968348,
+        "insertion_percent": 33.072431199252605
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200352
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0089",
+      "scenario_id": "227db7c0abed3a562213fc501190275480742ce2e784cf2035b549a2b612ac56",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.018428487610072,
+        "fuel_temperature_K": 574.0858706310391,
+        "moderator_temperature_K": 561.3429195471108,
+        "coolant_pressure_MPa": 15.885049163363874,
+        "elemental_boron_ppm": 672.5884020561352,
+        "pin_pitch_cm": 1.259093553237617,
+        "pellet_radius_cm": 0.39323401340749115,
+        "insertion_percent": 13.702607154846191
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200356
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0090",
+      "scenario_id": "12ce4386cbdac1d222357453ffe8736e7b95889bfa211d683cfb2cfe4bf588e6",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5112959410995246,
+        "fuel_temperature_K": 569.7495513446629,
+        "moderator_temperature_K": 568.5861622579396,
+        "coolant_pressure_MPa": 15.433425980620086,
+        "elemental_boron_ppm": 879.373528319411,
+        "pin_pitch_cm": 1.2552902203798295,
+        "pellet_radius_cm": 0.3939246109966189,
+        "insertion_percent": 75.92513673007488
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200360
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0091",
+      "scenario_id": "b890231b7cbcf41c80d2bfeeeb6339a291879c4c37819c7427feca0340b50f28",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8500440520234407,
+        "fuel_temperature_K": 567.6559653542936,
+        "moderator_temperature_K": 573.1890103630722,
+        "coolant_pressure_MPa": 15.594799819402397,
+        "elemental_boron_ppm": 370.5649737501517,
+        "pin_pitch_cm": 1.2512366070784628,
+        "pellet_radius_cm": 0.3943047304684296,
+        "insertion_percent": 87.32239380478859
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200364
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0092",
+      "scenario_id": "eba6cf403b50b0a4d3bc378bae4f35d483c3d3fa09eeec4adb61fc3f81926ed3",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7060590026900173,
+        "fuel_temperature_K": 573.320256382227,
+        "moderator_temperature_K": 560.4912828318775,
+        "coolant_pressure_MPa": 15.078664346598089,
+        "elemental_boron_ppm": 210.19622299354523,
+        "pin_pitch_cm": 1.2543771778605879,
+        "pellet_radius_cm": 0.39345722304657105,
+        "insertion_percent": 24.514690414071083
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200368
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0093",
+      "scenario_id": "2e9380fa79b05e41a7bba3b6a4bb67162e812024289f16a9176a54ab2179c1cf",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.988427156955004,
+        "fuel_temperature_K": 570.3590548820794,
+        "moderator_temperature_K": 558.1982415392995,
+        "coolant_pressure_MPa": 15.18974621873349,
+        "elemental_boron_ppm": 845.63396461308,
+        "pin_pitch_cm": 1.2643481401354075,
+        "pellet_radius_cm": 0.3923343769460917,
+        "insertion_percent": 99.51225938275456
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200372
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0094",
+      "scenario_id": "b1513847d3e63e495afa637defa2469e883c1dcd491f6962747aa5673a99233a",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.3816422334872187,
+        "fuel_temperature_K": 575.944610632956,
+        "moderator_temperature_K": 575.4808307662606,
+        "coolant_pressure_MPa": 15.738107739947736,
+        "elemental_boron_ppm": 519.7068629320711,
+        "pin_pitch_cm": 1.260035633482039,
+        "pellet_radius_cm": 0.39052500255871564,
+        "insertion_percent": 12.320247385650873
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200376
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0095",
+      "scenario_id": "0a2436f376b9c25fe92a0af0951a189956d2c827f04e9ba37a93db89dc053ce2",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7936211856082083,
+        "fuel_temperature_K": 571.4315993189812,
+        "moderator_temperature_K": 566.3333825618029,
+        "coolant_pressure_MPa": 15.29012183751911,
+        "elemental_boron_ppm": 60.41008159518242,
+        "pin_pitch_cm": 1.265944252293557,
+        "pellet_radius_cm": 0.39028252112679185,
+        "insertion_percent": 0.9275679476559162
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200380
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0096",
+      "scenario_id": "c1f13f44e33191d3988ce5b8e3de4bb2aea384440948d7315a5fc28a879338d6",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5500695900060237,
+        "fuel_temperature_K": 567.0177654586732,
+        "moderator_temperature_K": 563.5969200581312,
+        "coolant_pressure_MPa": 15.773971143178642,
+        "elemental_boron_ppm": 341.3471998181194,
+        "pin_pitch_cm": 1.2696695326454939,
+        "pellet_radius_cm": 0.39193507987540216,
+        "insertion_percent": 88.70475376024842
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200384
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0097",
+      "scenario_id": "5a217a6a0854e92d552f4d15941f593122aaac86bfb5d9b8025c18b4b119e2b6",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0994683456607164,
+        "fuel_temperature_K": 570.9494313821197,
+        "moderator_temperature_K": 564.1138225086033,
+        "coolant_pressure_MPa": 15.542594827711582,
+        "elemental_boron_ppm": 864.4564186921343,
+        "pin_pitch_cm": 1.2571207823790609,
+        "pellet_radius_cm": 0.3917281804373488,
+        "insertion_percent": 60.30145920813084
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200388
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0098",
+      "scenario_id": "465fb6ea0f0fe203f5f2c0ef0ba71ff0a8ece60fca2706c02c129d18712e3389",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4817432252690197,
+        "fuel_temperature_K": 575.3637224473059,
+        "moderator_temperature_K": 566.205884296447,
+        "coolant_pressure_MPa": 15.025404635816813,
+        "elemental_boron_ppm": 687.5259607331827,
+        "pin_pitch_cm": 1.2585126863978804,
+        "pellet_radius_cm": 0.391037592375651,
+        "insertion_percent": 48.07931259274483
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200392
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0099",
+      "scenario_id": "204c73e73c7b092dc1f568b66078a164c9c4fe3e58cc0722e662e0c99ed81be5",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.869551895093173,
+        "fuel_temperature_K": 572.0228830389678,
+        "moderator_temperature_K": 575.9792487733066,
+        "coolant_pressure_MPa": 15.93825002387166,
+        "elemental_boron_ppm": 194.91322429385036,
+        "pin_pitch_cm": 1.2525453917309641,
+        "pellet_radius_cm": 0.3906550364429131,
+        "insertion_percent": 40.137604996562004
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200396
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0100",
+      "scenario_id": "d621184ea35d5e40168131fbd5469861ac80f8c30c05d34453d63597aaf27e0d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6384060498327018,
+        "fuel_temperature_K": 566.4365637153387,
+        "moderator_temperature_K": 558.091669421643,
+        "coolant_pressure_MPa": 15.48569791764021,
+        "elemental_boron_ppm": 385.8870181487873,
+        "pin_pitch_cm": 1.2518186980485917,
+        "pellet_radius_cm": 0.391502515245229,
+        "insertion_percent": 52.94645130634308
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200400
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0101",
+      "scenario_id": "9569dbf7fa3eaab95a2e6aa6f257061f31cf8054432fc3f5c1e32ab3b23cbf2e",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9185794474557043,
+        "fuel_temperature_K": 574.744597826153,
+        "moderator_temperature_K": 560.9694070592523,
+        "coolant_pressure_MPa": 15.34727281704545,
+        "elemental_boron_ppm": 534.7676171455532,
+        "pin_pitch_cm": 1.2619456055574119,
+        "pellet_radius_cm": 0.3927034289389849,
+        "insertion_percent": 27.94697666540742
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200404
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0102",
+      "scenario_id": "2aafd74c4625d40fd0f96ce5418ba3ff5747a1a4a86fd3a32c710da17e4e6b0d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4004151568748058,
+        "fuel_temperature_K": 569.0807639285922,
+        "moderator_temperature_K": 573.1002902463078,
+        "coolant_pressure_MPa": 15.830097831785679,
+        "elemental_boron_ppm": 830.5936739780009,
+        "pin_pitch_cm": 1.2636878632195294,
+        "pellet_radius_cm": 0.39451279379893095,
+        "insertion_percent": 65.13860570266843
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200408
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0103",
+      "scenario_id": "9d75d308288af9de55c09faa87c5d1351fa729e575b901c5122e35eb1a1c170a",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.76186797991395,
+        "fuel_temperature_K": 568.3156163841486,
+        "moderator_temperature_K": 569.1239699572325,
+        "coolant_pressure_MPa": 15.133552961051464,
+        "elemental_boron_ppm": 357.0239680353552,
+        "pin_pitch_cm": 1.2677607730776073,
+        "pellet_radius_cm": 0.39475771206431093,
+        "insertion_percent": 73.078787419945
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200412
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0104",
+      "scenario_id": "c15a2d8ca90ce7475a8eb985f7c80cf1db4fa8d82e131b7a9cac664ef45399b8",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6303802392445506,
+        "fuel_temperature_K": 572.6511721722782,
+        "moderator_temperature_K": 561.1969576627016,
+        "coolant_pressure_MPa": 15.68101616576314,
+        "elemental_boron_ppm": 44.77237360551953,
+        "pin_pitch_cm": 1.2666033167019486,
+        "pellet_radius_cm": 0.3931051819352433,
+        "insertion_percent": 35.30045868828893
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200416
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0105",
+      "scenario_id": "41699fcdc052ee5d8ad5a4a13b9b2702fb0e9a87edbe534f6b575f071d1a47e5",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0301011287607253,
+        "fuel_temperature_K": 573.4285453744233,
+        "moderator_temperature_K": 567.812648139894,
+        "coolant_pressure_MPa": 15.416279909200966,
+        "elemental_boron_ppm": 801.5090022934601,
+        "pin_pitch_cm": 1.2604678864218295,
+        "pellet_radius_cm": 0.3942919506132603,
+        "insertion_percent": 17.921442072838545
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200420
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0106",
+      "scenario_id": "2164fc84f3f76411b0f9949a82513148c87f7f19ddc438c9b3bdfb84848c4f35",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5228777447715403,
+        "fuel_temperature_K": 567.8422267213464,
+        "moderator_temperature_K": 564.9289338514209,
+        "coolant_pressure_MPa": 15.902202860452235,
+        "elemental_boron_ppm": 502.94454528484493,
+        "pin_pitch_cm": 1.263920312281698,
+        "pellet_radius_cm": 0.3935713963257149,
+        "insertion_percent": 79.94780084118247
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200424
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0107",
+      "scenario_id": "bd88f06a2abe26cd498b2f1bc7abb7655e0d879e2edca8fb3c7d01f0d7b8ee5d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.838188350107521,
+        "fuel_temperature_K": 569.5425853729248,
+        "moderator_temperature_K": 557.1977961659431,
+        "coolant_pressure_MPa": 15.063583851791918,
+        "elemental_boron_ppm": 13.902423600666225,
+        "pin_pitch_cm": 1.2698672389611603,
+        "pellet_radius_cm": 0.3931699652504176,
+        "insertion_percent": 81.83480305597186
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200428
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0108",
+      "scenario_id": "1943751a660168c2a9d71ce69d12f4ffbb5fb4c29c988cf0f59138ef6c2cac4d",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6942941382527352,
+        "fuel_temperature_K": 573.9568771086633,
+        "moderator_temperature_K": 574.2949967682362,
+        "coolant_pressure_MPa": 15.609872681088746,
+        "elemental_boron_ppm": 326.9861744949594,
+        "pin_pitch_cm": 1.2657518865168096,
+        "pellet_radius_cm": 0.39404610972385856,
+        "insertion_percent": 18.83111959323287
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200432
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0109",
+      "scenario_id": "4211d66548c488ba7a3359d8911be63b831f24b6c91415399cb0929d7978d3b4",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9766622534021736,
+        "fuel_temperature_K": 567.2212707474828,
+        "moderator_temperature_K": 572.207027528435,
+        "coolant_pressure_MPa": 15.72096158657223,
+        "elemental_boron_ppm": 719.3787291180342,
+        "pin_pitch_cm": 1.2554880030266942,
+        "pellet_radius_cm": 0.3901890985807404,
+        "insertion_percent": 93.83011888712645
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200436
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0110",
+      "scenario_id": "434d81b633442a023930cca31b304c6a7d19c4eff587dbc881e555847b503876",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.369786492455751,
+        "fuel_temperature_K": 571.556827057153,
+        "moderator_temperature_K": 559.2845448888838,
+        "coolant_pressure_MPa": 15.206899997778237,
+        "elemental_boron_ppm": 893.5709031298757,
+        "pin_pitch_cm": 1.2589001956768333,
+        "pellet_radius_cm": 0.3919686104450375,
+        "insertion_percent": 6.83427769690752
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200440
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0111",
+      "scenario_id": "49a4fbd72601fce7e51d23310be602a5b518929df9e7958f2e7754ef28dc0ea1",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.805202938988805,
+        "fuel_temperature_K": 575.8377605341375,
+        "moderator_temperature_K": 562.8031110428274,
+        "coolant_pressure_MPa": 15.758890730328858,
+        "elemental_boron_ppm": 415.95450821332633,
+        "pin_pitch_cm": 1.2548092018812895,
+        "pellet_radius_cm": 0.39219456891063603,
+        "insertion_percent": 4.94880136102438
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200444
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0112",
+      "scenario_id": "4dc0a4013c69a3e854cec139893edde00fbd470476b1dc24cc9f5658bebb3a61",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.561742180865258,
+        "fuel_temperature_K": 570.1739271581173,
+        "moderator_temperature_K": 569.9396915398538,
+        "coolant_pressure_MPa": 15.305194617249072,
+        "elemental_boron_ppm": 225.8129870519042,
+        "pin_pitch_cm": 1.25080992359668,
+        "pellet_radius_cm": 0.39057074138894676,
+        "insertion_percent": 92.92196724563837
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200448
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0113",
+      "scenario_id": "fce8362cc3660d4c48bab40ef207550a0d4f4c41d82e198b957388a1308143f9",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9229272733442486,
+        "fuel_temperature_K": 566.0854768231511,
+        "moderator_temperature_K": 563.2920941002667,
+        "coolant_pressure_MPa": 15.311079135164618,
+        "elemental_boron_ppm": 552.7691099792719,
+        "pin_pitch_cm": 1.2565076009370386,
+        "pellet_radius_cm": 0.3914460293436423,
+        "insertion_percent": 90.48505518585443
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200452
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0114",
+      "scenario_id": "ccf17a14b20c96a5195ab46a6a01618a62878154e1c4cb1e43c1fb2ccb16a5ce",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.65532164266333,
+        "fuel_temperature_K": 575.8093375749886,
+        "moderator_temperature_K": 571.2477173879743,
+        "coolant_pressure_MPa": 15.567276718094945,
+        "elemental_boron_ppm": 901.9789721583948,
+        "pin_pitch_cm": 1.2578910860046744,
+        "pellet_radius_cm": 0.39112481254618614,
+        "insertion_percent": 47.308830078691244
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200456
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0115",
+      "scenario_id": "b6229f472d5deb8d41acf3eb576dc4964e974d3d222624fe4db43d4b0afae81b",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8891851509921254,
+        "fuel_temperature_K": 573.3182410188019,
+        "moderator_temperature_K": 568.1362108364701,
+        "coolant_pressure_MPa": 15.16190433036536,
+        "elemental_boron_ppm": 468.2820765534416,
+        "pin_pitch_cm": 1.2534424552880228,
+        "pellet_radius_cm": 0.3908179316855967,
+        "insertion_percent": 38.050108682364225
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200460
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0116",
+      "scenario_id": "1ef3da86f999f9a6ce14d24d61e88952f1dd43fba5d85a2fb0a8f03ef7caef71",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.407712198700756,
+        "fuel_temperature_K": 568.5962095335126,
+        "moderator_temperature_K": 556.4037237353623,
+        "coolant_pressure_MPa": 15.968404903076589,
+        "elemental_boron_ppm": 26.731947669759393,
+        "pin_pitch_cm": 1.2520598281919957,
+        "pellet_radius_cm": 0.39176746684126557,
+        "insertion_percent": 99.92769565433264
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200464
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0117",
+      "scenario_id": "0132f412ad3732d53d47039b8d2055f664cfb5b2b5a5ef5e3cd9beef8c23e37f",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0911706484854222,
+        "fuel_temperature_K": 574.4921978414059,
+        "moderator_temperature_K": 559.1268996186554,
+        "coolant_pressure_MPa": 15.817413772456348,
+        "elemental_boron_ppm": 752.6990682352334,
+        "pin_pitch_cm": 1.2695385937951504,
+        "pellet_radius_cm": 0.39495652354322375,
+        "insertion_percent": 35.78358143568039
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200468
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0118",
+      "scenario_id": "a3a9cccb564bb92becee02acb33e3c55f0aeadca8cf3c18b6a358e8c6c0f8f7c",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.6056633967906238,
+        "fuel_temperature_K": 567.2610054574907,
+        "moderator_temperature_K": 570.2563557997346,
+        "coolant_pressure_MPa": 15.061918898485601,
+        "elemental_boron_ppm": 701.9912299001589,
+        "pin_pitch_cm": 1.2659636038541795,
+        "pellet_radius_cm": 0.3927801814489067,
+        "insertion_percent": 77.00687320902944
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200472
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0119",
+      "scenario_id": "402e8f958733c54624aecccb3f2289c608c81eab101e9713199e77d001af5658",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.7469030641019345,
+        "fuel_temperature_K": 569.7522188387811,
+        "moderator_temperature_K": 574.5960172489285,
+        "coolant_pressure_MPa": 15.717077812179923,
+        "elemental_boron_ppm": 176.9601354142651,
+        "pin_pitch_cm": 1.2604114436544478,
+        "pellet_radius_cm": 0.393089564810507,
+        "insertion_percent": 86.46228918805718
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200476
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0120",
+      "scenario_id": "e77139e2dbb267b0a7db62f759a89b3f3b7aa039b3be9a46c6185a1a8dc2d8b7",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.4811223302036525,
+        "fuel_temperature_K": 571.9815771877766,
+        "moderator_temperature_K": 564.7873630411923,
+        "coolant_pressure_MPa": 15.41030147857964,
+        "elemental_boron_ppm": 318.1113822385669,
+        "pin_pitch_cm": 1.2639873291179538,
+        "pellet_radius_cm": 0.3946424707630649,
+        "insertion_percent": 26.538018509745598
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200480
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0121",
+      "scenario_id": "2d2e9bc9ff9103113f5ae973a4c55554607a784e254523e1c5c1b9aee7706178",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.9682316737249494,
+        "fuel_temperature_K": 571.4052454419434,
+        "moderator_temperature_K": 572.8343647010624,
+        "coolant_pressure_MPa": 15.890143039636314,
+        "elemental_boron_ppm": 679.396269377321,
+        "pin_pitch_cm": 1.2677726733312011,
+        "pellet_radius_cm": 0.393252068227157,
+        "insertion_percent": 10.663805063813925
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200484
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0122",
+      "scenario_id": "ec2827b354a038f7cdf9afb243c3213c3a79f5e69a01fb79136250509a988155",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.703732935152948,
+        "fuel_temperature_K": 570.5095102861524,
+        "moderator_temperature_K": 561.7055224850774,
+        "coolant_pressure_MPa": 15.240166178904474,
+        "elemental_boron_ppm": 790.5580966500565,
+        "pin_pitch_cm": 1.2666555489040912,
+        "pellet_radius_cm": 0.39416257975623015,
+        "insertion_percent": 52.32653710991144
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200488
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0123",
+      "scenario_id": "2c3bd8f1ebf39274d0d036670df2b825e088ad4cdba756eb5f38bea73d834d6c",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.8436577947810293,
+        "fuel_temperature_K": 568.0006062462926,
+        "moderator_temperature_K": 557.3658294454217,
+        "coolant_pressure_MPa": 15.520263923332095,
+        "elemental_boron_ppm": 341.6659298585728,
+        "pin_pitch_cm": 1.2621976773440837,
+        "pellet_radius_cm": 0.39385560400318353,
+        "insertion_percent": 61.52408327907324
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200492
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0124",
+      "scenario_id": "a83a3271f900bb17c226d630e87b43548a31ab14a2c77e8ad82f5eb2bdaf0e11",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.359432359598577,
+        "fuel_temperature_K": 573.8945133276284,
+        "moderator_temperature_K": 567.1738768406212,
+        "coolant_pressure_MPa": 15.35809194482863,
+        "elemental_boron_ppm": 138.141519902274,
+        "pin_pitch_cm": 1.2633144385181367,
+        "pellet_radius_cm": 0.39357348857913166,
+        "insertion_percent": 1.2580270878970623
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200496
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0125",
+      "scenario_id": "4b9e76f281dd8f6aecd1fd147e1ec147b926554ac85f45571384e42a2ce65c7c",
+      "controls": {
+        "u235_enrichment_wt_percent": 3.0427647260017694,
+        "fuel_temperature_K": 569.1655172072351,
+        "moderator_temperature_K": 568.6691755838692,
+        "coolant_pressure_MPa": 15.488289637491107,
+        "elemental_boron_ppm": 879.3096286710352,
+        "pin_pitch_cm": 1.2557939025759697,
+        "pellet_radius_cm": 0.3903380400920287,
+        "insertion_percent": 65.41104586794972
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200500
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0126",
+      "scenario_id": "fb053b337d49eb0a3daa59f973ac0373479ca62aa07a1ecc1a8e8d86d26d116b",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.5603765257634223,
+        "fuel_temperature_K": 572.5685839951038,
+        "moderator_temperature_K": 560.7141567245126,
+        "coolant_pressure_MPa": 15.639089668169618,
+        "elemental_boron_ppm": 590.5835100682452,
+        "pin_pitch_cm": 1.2597182991169393,
+        "pellet_radius_cm": 0.39192997086327525,
+        "insertion_percent": 22.576628625392914
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200504
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0127",
+      "scenario_id": "b65239ba3533cd93de49f3e245f37229033afda2edbb71f78c0508bd9107dcc9",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.795165385026485,
+        "fuel_temperature_K": 575.0773712098598,
+        "moderator_temperature_K": 563.8256400302052,
+        "coolant_pressure_MPa": 15.10865608137101,
+        "elemental_boron_ppm": 50.33112361561507,
+        "pin_pitch_cm": 1.2541764287278057,
+        "pellet_radius_cm": 0.3922393358685076,
+        "insertion_percent": 13.182101771235466
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200508
+      }
+    },
+    {
+      "experiment_id": "V2-OGRENCI_04-0128",
+      "scenario_id": "0a4b0259179df40c02901aa6dcf5df75db3a9243218db4d38cccb043f01f218a",
+      "controls": {
+        "u235_enrichment_wt_percent": 2.526644327584654,
+        "fuel_temperature_K": 566.676137264818,
+        "moderator_temperature_K": 575.5575107820332,
+        "coolant_pressure_MPa": 15.770676574669778,
+        "elemental_boron_ppm": 429.53784400597215,
+        "pin_pitch_cm": 1.250251707676798,
+        "pellet_radius_cm": 0.3900238935928792,
+        "insertion_percent": 74.62022313848138
+      },
+      "calculation": {
+        "particles_per_generation": 80000,
+        "batches": 600,
+        "inactive": 300,
+        "generations_per_batch": 1,
+        "threads": 6,
+        "seed": 200512
+      }
+    }
+  ]
+}
